@@ -1,25 +1,5 @@
 [
  {
-  "candidats": 753,
-  "cases": "16/44",
-  "chaines": 143,
-  "exemples": [
-   "@LeMondefr — HTTP 404",
-   "@BFMBusiness — HTTP 404",
-   "@LesEchosTV — HTTP 404",
-   "@lerevenumedia — HTTP 404",
-   "@Assemblee-nationale — HTTP 404"
-  ],
-  "flux_echecs": {
-   "HTTP 404": 140
-  },
-  "flux_lus": 3,
-  "le": "2026-11-14T07:36+00:00",
-  "resolues": 143,
-  "stock": 1355,
-  "unites": 28
- },
- {
   "candidats": 764,
   "cases": "15/44",
   "chaines": 143,
@@ -381,6 +361,18 @@
   "le": "2026-11-28T12:15+00:00",
   "resolues": 143,
   "stock": 1418,
+  "unites": 29
+ },
+ {
+  "candidats": 784,
+  "cases": "15/44",
+  "chaines": 143,
+  "exemples": [],
+  "flux_echecs": {},
+  "flux_lus": 143,
+  "le": "2026-11-29T08:46+00:00",
+  "resolues": 143,
+  "stock": 1415,
   "unites": 29
  }
 ]
