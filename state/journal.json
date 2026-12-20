@@ -1,17 +1,5 @@
 [
  {
-  "candidats": 809,
-  "cases": "14/44",
-  "chaines": 143,
-  "exemples": [],
-  "flux_echecs": {},
-  "flux_lus": 143,
-  "le": "2026-12-05T12:32+00:00",
-  "resolues": 143,
-  "stock": 1433,
-  "unites": 29
- },
- {
   "candidats": 802,
   "cases": "16/44",
   "chaines": 143,
@@ -381,6 +369,18 @@
   "le": "2026-12-20T06:24+00:00",
   "resolues": 143,
   "stock": 1454,
+  "unites": 30
+ },
+ {
+  "candidats": 823,
+  "cases": "16/44",
+  "chaines": 143,
+  "exemples": [],
+  "flux_echecs": {},
+  "flux_lus": 143,
+  "le": "2026-12-20T09:42+00:00",
+  "resolues": 143,
+  "stock": 1457,
   "unites": 30
  }
 ]
