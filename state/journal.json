@@ -1,18 +1,6 @@
 [
  {
   "candidats": 804,
-  "cases": "22/44",
-  "chaines": 143,
-  "exemples": [],
-  "flux_echecs": {},
-  "flux_lus": 143,
-  "le": "2026-12-09T12:45+00:00",
-  "resolues": 143,
-  "stock": 1456,
-  "unites": 30
- },
- {
-  "candidats": 804,
   "cases": "16/44",
   "chaines": 143,
   "exemples": [],
@@ -405,6 +393,26 @@
   "le": "2026-12-23T10:49+00:00",
   "resolues": 143,
   "stock": 1464,
+  "unites": 30
+ },
+ {
+  "candidats": 784,
+  "cases": "16/44",
+  "chaines": 143,
+  "exemples": [
+   "@LeMondefr — HTTP 503",
+   "@BFMBusiness — HTTP 503",
+   "@LesEchosTV — HTTP 503",
+   "@lerevenumedia — HTTP 503",
+   "@Assemblee-nationale — HTTP 503"
+  ],
+  "flux_echecs": {
+   "HTTP 503": 143
+  },
+  "flux_lus": 0,
+  "le": "2026-12-24T07:37+00:00",
+  "resolues": 143,
+  "stock": 1460,
   "unites": 30
  }
 ]
